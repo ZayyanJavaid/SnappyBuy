@@ -1,0 +1,183 @@
+ [
+  {
+    "img": "shoes/img1.png",
+    "name": "Classic White Sneakers",
+    "intro": "Timeless white sneakers for daily wear.",
+    "price": 5499
+  },
+  {
+    "img": "shoes/img2.png",
+    "name": "Black Leather Loafers",
+    "intro": "Elegant black leather slip-ons.",
+    "price": 7299
+  },
+  {
+    "img": "shoes/img3.png",
+    "name": "Brown Suede Boots",
+    "intro": "Stylish suede boots winter ready.",
+    "price": 8499
+  },
+  {
+    "img": "shoes/img4.png",
+    "name": "Running Sports Shoes",
+    "intro": "Lightweight running shoes with comfort.",
+    "price": 5999
+  },
+  {
+    "img": "shoes/img5.png",
+    "name": "High-Top Basketball Sneakers",
+    "intro": "Trendy high-top sneakers for streetwear.",
+    "price": 6899
+  },
+  {
+    "img": "shoes/img6.png",
+    "name": "Formal Derby Shoes",
+    "intro": "Classic brown derby shoes for office.",
+    "price": 7799
+  },
+  {
+    "img": "shoes/img7.png",
+    "name": "Slip-On Canvas Shoes",
+    "intro": "Casual canvas slip-on daily style.",
+    "price": 3999
+  },
+  {
+    "img": "shoes/img8.png",
+    "name": "Chelsea Leather Boots",
+    "intro": "Premium leather chelsea boot design.",
+    "price": 8999
+  },
+  {
+    "img": "shoes/img9.png",
+    "name": "Blue Denim Sneakers",
+    "intro": "Trendy sneakers with denim finish.",
+    "price": 4699
+  },
+  {
+    "img": "shoes/img10.png",
+    "name": "Oxford Dress Shoes",
+    "intro": "Polished oxford shoes for events.",
+    "price": 8199
+  },
+  {
+    "img": "shoes/img11.png",
+    "name": "Hiking Trekking Shoes",
+    "intro": "Durable trekking shoes adventure ready.",
+    "price": 8599
+  },
+  {
+    "img": "shoes/img12.png",
+    "name": "Casual Flip Flops",
+    "intro": "Everyday lightweight beach slippers.",
+    "price": 1999
+  },
+  {
+    "img": "shoes/img13.png",
+    "name": "Tan Leather Sandals",
+    "intro": "Open toe tan leather sandals.",
+    "price": 3299
+  },
+  {
+    "img": "shoes/img14.png",
+    "name": "Gray Training Sneakers",
+    "intro": "Light gray training workout sneakers.",
+    "price": 5599
+  },
+  {
+    "img": "shoes/img15.png",
+    "name": "Wingtip Brogue Shoes",
+    "intro": "Stylish wingtip brogue design formal.",
+    "price": 7899
+  },
+  {
+    "img": "shoes/img16.png",
+    "name": "Red Casual Sneakers",
+    "intro": "Bold red casual fashion sneakers.",
+    "price": 4699
+  },
+  {
+    "img": "shoes/img17.png",
+    "name": "Black Ankle Boots",
+    "intro": "Trendy ankle length black boots.",
+    "price": 8199
+  },
+  {
+    "img": "shoes/img18.png",
+    "name": "Slip-On Loafers",
+    "intro": "Comfortable suede slip-on loafers.",
+    "price": 6599
+  },
+  {
+    "img": "shoes/img19.png",
+    "name": "White Running Trainers",
+    "intro": "Lightweight running trainers daily jogs.",
+    "price": 5799
+  },
+  {
+    "img": "shoes/img20.png",
+    "name": "Brown Monk Strap Shoes",
+    "intro": "Unique buckle monk strap formal shoes.",
+    "price": 8499
+  },
+  {
+    "img": "shoes/img21.png",
+    "name": "Blue Casual Loafers",
+    "intro": "Trendy blue suede casual loafers.",
+    "price": 4999
+  },
+  {
+    "img": "shoes/img22.png",
+    "name": "Combat Leather Boots",
+    "intro": "Rugged combat style lace-up boots.",
+    "price": 9299
+  },
+  {
+    "img": "shoes/img23.png",
+    "name": "Mesh Running Sneakers",
+    "intro": "Breathable mesh sports running shoes.",
+    "price": 4899
+  },
+  {
+    "img": "shoes/img24.png",
+    "name": "Brown Casual Moccasins",
+    "intro": "Soft suede moccasins for comfort.",
+    "price": 4399
+  },
+  {
+    "img": "shoes/img25.png",
+    "name": "White High-Top Sneakers",
+    "intro": "Cool white high-top street sneakers.",
+    "price": 6799
+  },
+  {
+    "img": "shoes/img26.png",
+    "name": "Classic Black Formal Shoes",
+    "intro": "Elegant black lace-up formal shoes.",
+    "price": 7999
+  },
+  {
+    "img": "shoes/img27.png",
+    "name": "Lightweight Walking Shoes",
+    "intro": "Perfect everyday walking comfort shoes.",
+    "price": 4699
+  },
+  {
+    "img": "shoes/img28.png",
+    "name": "Brown Hiking Boots",
+    "intro": "Durable brown outdoor hiking boots.",
+    "price": 8899
+  },
+  {
+    "img": "shoes/img29.png",
+    "name": "Slip-On Sports Shoes",
+    "intro": "Easy wear slip-on sports trainers.",
+    "price": 5199
+  },
+  {
+    "img": "shoes/img30.png",
+    "name": "Velcro Strap Sneakers",
+    "intro": "Casual sneakers with velcro straps.",
+    "price": 3799
+  }
+]
+

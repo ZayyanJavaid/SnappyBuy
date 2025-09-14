@@ -1,0 +1,188 @@
+[
+  {
+    "img": "Jeans/img1.png",
+    "name": "Black Slim Fit Jeans",
+    "intro": "Sharp cut for sleek look",
+    "price": "$50"
+  },
+  {
+    "img": "Jeans/img2.png",
+    "name": "Grey Distressed Ripped Jeans",
+    "intro": "Street style with rugged touch",
+    "price": "$55"
+  },
+  {
+    "img": "Jeans/img3.png",
+    "name": "Light Wash Straight Jeans",
+    "intro": "Classic comfort with casual vibe",
+    "price": "$48"
+  },
+  {
+    "img": "Jeans/img4.png",
+    "name": "Dark Indigo Skinny Jeans",
+    "intro": "Modern fit with smooth finish",
+    "price": "$52"
+  },
+  {
+    "img": "Jeans/img5.png",
+    "name": "Stonewashed Slim Tapered Jeans",
+    "intro": "Vintage feel with slim cut",
+    "price": "$46"
+  },
+  {
+    "img": "Jeans/img6.png",
+    "name": "White Tapered Leg Jeans",
+    "intro": "Clean design for bold style",
+    "price": "$53"
+  },
+  {
+    "img": "Jeans/img7.png",
+    "name": "Blue Cargo Pocket Jeans",
+    "intro": "Utility fit with trendy design",
+    "price": "$57"
+  },
+  {
+    "img": "Jeans/img8.png",
+    "name": "Black High-Rise Slim Jeans",
+    "intro": "Elegant look for daily wear",
+    "price": "$60"
+  },
+  {
+    "img": "Jeans/img9.png",
+    "name": "Washed Blue Bootcut Jeans",
+    "intro": "Retro style with modern comfort",
+    "price": "$54"
+  },
+  {
+    "img": "Jeans/img10.png",
+    "name": "Acid Wash Straight Jeans",
+    "intro": "90s inspired with casual edge",
+    "price": "$49"
+  },
+  {
+    "img": "Jeans/img11.png",
+    "name": "Blue Cuffed Hem Jeans",
+    "intro": "Trendy rolled style for casual",
+    "price": "$47"
+  },
+  {
+    "img": "Jeans/img12.png",
+    "name": "Charcoal Slim Tapered Jeans",
+    "intro": "Urban style with clean fit",
+    "price": "$59"
+  },
+  {
+    "img": "Jeans/img13.png",
+    "name": "Midnight Blue Stretch Jeans",
+    "intro": "Flexible fabric with sharp cut",
+    "price": "$51"
+  },
+  {
+    "img": "Jeans/img14.png",
+    "name": "Faded Grey Skinny Jeans",
+    "intro": "Edgy tone with slim silhouette",
+    "price": "$56"
+  },
+  {
+    "img": "Jeans/img15.png",
+    "name": "Classic Black Denim Jeans",
+    "intro": "Timeless design with versatile use",
+    "price": "$50"
+  },
+  {
+    "img": "Jeans/img16.png",
+    "name": "Blue Patchwork Denim Jeans",
+    "intro": "Unique details with creative blend",
+    "price": "$62"
+  },
+  {
+    "img": "Jeans/img17.png",
+    "name": "Olive Green Cargo Jeans",
+    "intro": "Rugged pockets with modern cut",
+    "price": "$58"
+  },
+  {
+    "img": "Jeans/img18.png",
+    "name": "Light Grey Straight Leg Jeans",
+    "intro": "Neutral shade with simple comfort",
+    "price": "$46"
+  },
+  {
+    "img": "Jeans/img19.png",
+    "name": "Washed Black Skinny Jeans",
+    "intro": "Sleek style with urban appeal",
+    "price": "$55"
+  },
+  {
+    "img": "Jeans/img20.png",
+    "name": "Navy Blue Cropped Jeans",
+    "intro": "Trendy ankle-length modern look",
+    "price": "$52"
+  },
+  {
+    "img": "Jeans/img21.png",
+    "name": "Beige Slim Cargo Jeans",
+    "intro": "Utility vibe with sleek cut",
+    "price": "$59"
+  },
+  {
+    "img": "Jeans/img22.png",
+    "name": "Dark Wash Slim Jeans",
+    "intro": "Polished tone for evening wear",
+    "price": "$61"
+  },
+  {
+    "img": "Jeans/img23.png",
+    "name": "Sky Blue Tapered Jeans",
+    "intro": "Light shade with slim comfort",
+    "price": "$48"
+  },
+  {
+    "img": "Jeans/img24.png",
+    "name": "Black Straight Fit Jeans",
+    "intro": "Everyday essential with neat cut",
+    "price": "$50"
+  },
+  {
+    "img": "Jeans/img25.png",
+    "name": "Light Blue Ripped Jeans",
+    "intro": "Distressed look with trendy appeal",
+    "price": "$53"
+  },
+  {
+    "img": "Jeans/img26.png",
+    "name": "Indigo Wide Leg Jeans",
+    "intro": "Loose retro style with edge",
+    "price": "$57"
+  },
+  {
+    "img": "Jeans/img27.png",
+    "name": "Grey Cargo Fit Jeans",
+    "intro": "Practical style with sleek design",
+    "price": "$59"
+  },
+  {
+    "img": "Jeans/img28.png",
+    "name": "Dark Blue Slim Jeans",
+    "intro": "Smart denim for modern wear",
+    "price": "$54"
+  },
+  {
+    "img": "Jeans/img29.png",
+    "name": "White Straight Denim Jeans",
+    "intro": "Bright design with bold vibe",
+    "price": "$56"
+  },
+  {
+    "img": "Jeans/img30.png",
+    "name": "Classic Indigo Slim Jeans",
+    "intro": "Timeless cut for daily wear",
+    "price": "$49"
+  },
+  {
+    "img": "Jeans/img31.png",
+    "name": "Steel Grey Skinny Jeans",
+    "intro": "Urban fit with modern vibe",
+    "price": "$55"
+  }
+]

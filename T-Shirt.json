@@ -1,0 +1,188 @@
+[
+  {
+    "img": "T-Shirt/img1.png",
+    "name": "Classic White T-Shirt",
+    "intro": "Soft cotton plain white tee.",
+    "price": 999 
+  },
+  {
+    "img": "T-Shirt/img2.png",
+    "name": "Black Crew Neck T-Shirt",
+    "intro": "Casual plain black round neck.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img3.png",
+    "name": "Navy Blue T-Shirt",
+    "intro": "Deep navy plain casual wear.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img4.png",
+    "name": "Grey Melange T-Shirt",
+    "intro": "Trendy plain grey cotton style.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img5.png",
+    "name": "Olive Green T-Shirt",
+    "intro": "Earthy olive plain summer look.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img6.png",
+    "name": "Red Plain T-Shirt",
+    "intro": "Bold plain red everyday wear.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img7.png",
+    "name": "Sky Blue T-Shirt",
+    "intro": "Light blue fresh casual style.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img8.png",
+    "name": "Charcoal Black T-Shirt",
+    "intro": "Modern charcoal plain slim fit.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img9.png",
+    "name": "Beige Cotton T-Shirt",
+    "intro": "Neutral beige lightweight tee.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img10.png",
+    "name": "Maroon Plain T-Shirt",
+    "intro": "Rich maroon casual cotton wear.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img11.png",
+    "name": "Forest Green T-Shirt",
+    "intro": "Deep green plain casual tee.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img12.png",
+    "name": "Light Pink T-Shirt",
+    "intro": "Soft pink summer casual style.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img13.png",
+    "name": "Steel Grey T-Shirt",
+    "intro": "Cool grey plain sporty cut.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img14.png",
+    "name": "Royal Blue T-Shirt",
+    "intro": "Bold royal blue plain tee.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img15.png",
+    "name": "Peach Plain T-Shirt",
+    "intro": "Soft peach summer casual wear.",
+    "price": 1099 
+  },
+  { 
+    "img": "T-Shirt/img16.png",
+    "name": "Chocolate Brown T-Shirt",
+    "intro": "Rich brown casual plain cut.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img17.png",
+    "name": "Ivory White T-Shirt",
+    "intro": "Elegant ivory soft cotton tee.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img18.png",
+    "name": "Turquoise Blue T-Shirt",
+    "intro": "Trendy turquoise casual style.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img19.png",
+    "name": "Dark Purple T-Shirt",
+    "intro": "Unique dark purple plain wear.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img20.png",
+    "name": "Light Yellow T-Shirt",
+    "intro": "Bright yellow cheerful plain tee.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img21.png",
+    "name": "Teal Green T-Shirt",
+    "intro": "Trendy teal plain summer cut.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img22.png",
+    "name": "Ash Grey T-Shirt",
+    "intro": "Minimal ash grey casual tee.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img23.png",
+    "name": "Classic Black Polo T-Shirt",
+    "intro": "Timeless black polo plain style.",
+    "price": 1499 
+  },
+  {
+    "img": "T-Shirt/img24.png",
+    "name": "Cream Cotton T-Shirt",
+    "intro": "Soft cream lightweight plain cut.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img25.png",
+    "name": "Dark Navy T-Shirt",
+    "intro": "Classic navy plain slim fit.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img26.png",
+    "name": "Powder Blue T-Shirt",
+    "intro": "Light powder blue casual tee.",
+    "price": 1199 
+  },
+  {
+    "img": "T-Shirt/img27.png",
+    "name": "Mint Green T-Shirt",
+    "intro": "Refreshing mint plain summer cut.",
+    "price": 1099 
+  },
+  {
+    "img": "T-Shirt/img28.png",
+    "name": "Wine Red T-Shirt",
+    "intro": "Elegant wine red plain wear.",
+    "price": 1399 
+  },
+  {
+    "img": "T-Shirt/img29.png",
+    "name": "Pearl White T-Shirt",
+    "intro": "Bright pearl plain soft cotton.",
+    "price": 1299 
+  },
+  {
+    "img": "T-Shirt/img30.png",
+    "name": "Midnight Black T-Shirt",
+    "intro": "Deep black plain modern fit.",
+    "price": 1399 
+  },
+  {
+    "img": "T-Shirt/img31.png",
+    "name": "Sand Beige T-Shirt",
+    "intro": "Neutral sand tone plain tee.",
+    "price": 1199 
+  }
+]

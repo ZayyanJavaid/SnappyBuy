@@ -1,0 +1,194 @@
+[
+  {
+    "img": "Caps/img1.png",
+    "name": "Classic Baseball Cap",
+    "intro": "Everyday casual baseball style cap.",
+    "price": 1999
+  },
+  {
+    "img": "Caps/img2.png",
+    "name": "Denim Blue Cap",
+    "intro": "Trendy denim fabric casual cap.",
+    "price": 2299
+  },
+  {
+    "img": "Caps/img3.png",
+    "name": "Black Snapback Cap",
+    "intro": "Adjustable flat brim snapback cap.",
+    "price": 2499
+  },
+  {
+    "img": "Caps/img4.png",
+    "name": "Winter Wool Beanie",
+    "intro": "Warm woolen beanie for cold days.",
+    "price": 1899
+  },
+  {
+    "img": "Caps/img5.png",
+    "name": "Sports Mesh Cap",
+    "intro": "Lightweight breathable sports cap.",
+    "price": 2099
+  },
+  {
+    "img": "Caps/img6.png",
+    "name": "Trucker Style Cap",
+    "intro": "Classic mesh trucker cap design.",
+    "price": 2199
+  },
+  {
+    "img": "Caps/img7.png",
+    "name": "White Cotton Cap",
+    "intro": "Simple plain white cotton cap.",
+    "price": 1799
+  },
+  {
+    "img": "Caps/img8.png",
+    "name": "Military Camo Cap",
+    "intro": "Trendy camouflage print cap style.",
+    "price": 2399
+  },
+  {
+    "img": "Caps/img9.png",
+    "name": "Flat Brim Cap",
+    "intro": "Streetwear flat brim trendy cap.",
+    "price": 2599
+  },
+  {
+    "img": "Caps/img10.png",
+    "name": "Bucket Hat Cap",
+    "intro": "Cool bucket style fabric cap.",
+    "price": 2299
+  },
+  {
+    "img": "Caps/img11.png",
+    "name": "Logo Print Cap",
+    "intro": "Casual cap with front logo print.",
+    "price": 1999
+  },
+  {
+    "img": "Caps/img12.png",
+    "name": "Ribbed Knit Beanie",
+    "intro": "Soft ribbed knit beanie cap.",
+    "price": 1799
+  },
+  {
+    "img": "Caps/img13.png",
+    "name": "Black Leather Cap",
+    "intro": "Stylish faux leather finish cap.",
+    "price": 2899
+  },
+  {
+    "img": "Caps/img14.png",
+    "name": "Striped Cotton Cap",
+    "intro": "Casual striped cotton summer cap.",
+    "price": 1999
+  },
+  {
+    "img": "Caps/img15.png",
+    "name": "Classic Polo Cap",
+    "intro": "Everyday polo design casual cap.",
+    "price": 2299
+  },
+  {
+    "img": "Caps/img16.png",
+    "name": "Corduroy Winter Cap",
+    "intro": "Soft corduroy warm fabric cap.",
+    "price": 2499
+  },
+  {
+    "img": "Caps/img17.png",
+    "name": "Pastel Pink Cap",
+    "intro": "Trendy pastel pink casual cap.",
+    "price": 2199
+  },
+  {
+    "img": "Caps/img18.png",
+    "name": "Sporty Running Cap",
+    "intro": "Lightweight cap for outdoor running.",
+    "price": 2099
+  },
+  {
+    "img": "Caps/img19.png",
+    "name": "Denim Bucket Cap",
+    "intro": "Cool denim bucket casual cap.",
+    "price": 2399
+  },
+  {
+    "img": "Caps/img20.png",
+    "name": "Black Trucker Cap",
+    "intro": "Everyday black mesh trucker style.",
+    "price": 2199
+  },
+  {
+    "img": "Caps/img21.png",
+    "name": "Graphic Print Cap",
+    "intro": "Cap with bold graphic artwork.",
+    "price": 2599
+  },
+  {
+    "img": "Caps/img22.png",
+    "name": "Wool Blend Beanie",
+    "intro": "Soft wool blend winter beanie.",
+    "price": 1999
+  },
+  {
+    "img": "Caps/img23.png",
+    "name": "Classic Red Baseball Cap",
+    "intro": "Bright red casual baseball cap.",
+    "price": 1999
+  },
+  {
+    "img": "Caps/img24.png",
+    "name": "Distressed Denim Cap",
+    "intro": "Vintage washed denim casual cap.",
+    "price": 2399
+  },
+  {
+    "img": "Caps/img25.png",
+    "name": "Embroidered Logo Cap",
+    "intro": "Cap with detailed embroidery logo.",
+    "price": 2499
+  },
+  {
+    "img": "Caps/img26.png",
+    "name": "Grey Sports Training Cap",
+    "intro": "Light grey breathable sports cap.",
+    "price": 2099
+  },
+  {
+    "img": "Caps/img27.png",
+    "name": "Plaid Check Cap",
+    "intro": "Casual plaid check design cap.",
+    "price": 2299
+  },
+  {
+    "img": "Caps/img28.png",
+    "name": "Leather Patch Cap",
+    "intro": "Cap with stylish leather patch.",
+    "price": 2699
+  },
+  {
+    "img": "Caps/img29.png",
+    "name": "White Bucket Cap",
+    "intro": "Minimalist plain white bucket hat.",
+    "price": 2199
+  },
+  {
+    "img": "Caps/img30.png",
+    "name": "Cuffed Knit Beanie",
+    "intro": "Classic cuffed knit beanie cap.",
+    "price": 1899
+  },
+  {
+    "img": "Caps/img31.png",
+    "name": "Two-Tone Baseball Cap",
+    "intro": "Stylish two-color baseball cap.",
+    "price": 2299
+  },
+  {
+    "img": "Caps/img32.png",
+    "name": "Vintage Washed Cap",
+    "intro": "Faded vintage look casual cap.",
+    "price": 2399
+  }
+]

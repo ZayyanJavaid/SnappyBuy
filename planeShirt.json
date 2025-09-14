@@ -1,0 +1,194 @@
+[
+  {
+    "img": "PlaneShirt/img1.png",
+    "name": "Classic White Cotton Shirt",
+    "intro": "Timeless plain white formal wear.",
+    "price": 1999 
+  },
+  {
+    "img": "PlaneShirt/img2.png",
+    "name": "Black Slim Fit Shirt",
+    "intro": "Sleek plain black modern cut.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img3.png",
+    "name": "Sky Blue Plain Shirt",
+    "intro": "Light blue fresh casual look.",
+    "price": 2099 
+  },
+  {
+    "img": "PlaneShirt/img4.png",
+    "name": "Olive Green Shirt",
+    "intro": "Earthy olive tone classic fit.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img5.png",
+    "name": "Grey Formal Shirt",
+    "intro": "Minimal grey office-ready style.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img6.png",
+    "name": "Navy Blue Shirt",
+    "intro": "Deep navy versatile plain shirt.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img7.png",
+    "name": "Beige Plain Shirt",
+    "intro": "Neutral beige soft cotton fabric.",
+    "price": 2099 
+  },
+  {
+    "img": "PlaneShirt/img8.png",
+    "name": "Maroon Slim Fit Shirt",
+    "intro": "Bold maroon modern plain cut.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img9.png",
+    "name": "Light Pink Plain Shirt",
+    "intro": "Soft pink casual plain look.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img10.png",
+    "name": "Dark Brown Shirt",
+    "intro": "Rugged dark brown formal wear.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img11.png",
+    "name": "Steel Grey Shirt",
+    "intro": "Cool grey plain office shirt.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img12.png",
+    "name": "Mint Green Shirt",
+    "intro": "Fresh mint casual summer tone.",
+    "price": 2099 
+  },
+  {
+    "img": "PlaneShirt/img13.png",
+    "name": "Royal Blue Plain Shirt",
+    "intro": "Rich royal blue classy style.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img14.png",
+    "name": "Peach Plain Cotton Shirt",
+    "intro": "Soft peach breathable fabric.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img15.png",
+    "name": "Charcoal Black Shirt",
+    "intro": "Bold charcoal plain smart wear.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img16.png",
+    "name": "Light Grey Slim Fit Shirt",
+    "intro": "Minimal slim grey cotton style.",
+    "price": 2099 
+  },
+  {
+    "img": "PlaneShirt/img17.png",
+    "name": "Khaki Plain Shirt",
+    "intro": "Casual khaki tone plain shirt.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img18.png",
+    "name": "Deep Purple Shirt",
+    "intro": "Unique purple plain cotton wear.",
+    "price": 2399 
+  },
+  {
+    "img": "PlaneShirt/img19.png",
+    "name": "Ivory White Shirt",
+    "intro": "Elegant ivory plain formal look.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img20.png",
+    "name": "Teal Blue Shirt",
+    "intro": "Trendy teal plain shirt style.",
+    "price": 2399 
+  },
+  {
+    "img": "PlaneShirt/img21.png",
+    "name": "Sand Beige Shirt",
+    "intro": "Soft sand plain neutral tone.",
+    "price": 2099 
+  },
+  {
+    "img": "PlaneShirt/img22.png",
+    "name": "Forest Green Shirt",
+    "intro": "Rich green casual plain look.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img23.png",
+    "name": "Classic Black Formal Shirt",
+    "intro": "Pure black timeless office wear.",
+    "price": 2499 
+  },
+  {
+    "img": "PlaneShirt/img24.png",
+    "name": "Powder Blue Shirt",
+    "intro": "Light blue refreshing summer vibe.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img25.png",
+    "name": "Cream Plain Cotton Shirt",
+    "intro": "Soft cream breathable formal shirt.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img26.png",
+    "name": "Dark Navy Shirt",
+    "intro": "Classic dark navy plain cut.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img27.png",
+    "name": "Light Yellow Shirt",
+    "intro": "Soft yellow cheerful plain shirt.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img28.png",
+    "name": "Chocolate Brown Shirt",
+    "intro": "Rich brown stylish plain wear.",
+    "price": 2399 
+  },
+  {
+    "img": "PlaneShirt/img29.png",
+    "name": "Ash Grey Shirt",
+    "intro": "Cool ash tone casual look.",
+    "price": 2199 
+  },
+  {
+    "img": "PlaneShirt/img30.png",
+    "name": "Wine Red Plain Shirt",
+    "intro": "Elegant wine red plain style.",
+    "price": 2499 
+  },
+  {
+    "img": "PlaneShirt/img31.png",
+    "name": "Pearl White Shirt",
+    "intro": "Bright pearl white soft fabric.",
+    "price": 2299 
+  },
+  {
+    "img": "PlaneShirt/img32.png",
+    "name": "Midnight Black Shirt",
+    "intro": "Deep black smart plain cut.",
+    "price": 2399 
+  }
+]

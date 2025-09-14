@@ -1,0 +1,188 @@
+ [
+  {
+    "img": "CheckShirt/img1.png",
+    "name": "Navy Blue Check Shirt",
+    "intro": "Classic navy checks casual style.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img2.png",
+    "name": "Red & Black Check Shirt",
+    "intro": "Bold lumberjack style red checks.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img3.png",
+    "name": "Green Plaid Check Shirt",
+    "intro": "Trendy green plaid casual wear.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img4.png",
+    "name": "Grey & White Check Shirt",
+    "intro": "Minimal grey-white office look.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img5.png",
+    "name": "Brown Flannel Check Shirt",
+    "intro": "Warm brown flannel winter vibe.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img6.png",
+    "name": "Blue & White Check Shirt",
+    "intro": "Fresh blue-white casual style.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img7.png",
+    "name": "Black & Grey Check Shirt",
+    "intro": "Smart black-grey checked office wear.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img8.png",
+    "name": "Red & Navy Plaid Shirt",
+    "intro": "Classic red-navy plaid design.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img9.png",
+    "name": "Yellow & Black Check Shirt",
+    "intro": "Trendy yellow-black casual checks.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img10.png",
+    "name": "Olive & White Check Shirt",
+    "intro": "Earthy olive white plaid look.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img11.png",
+    "name": "Sky Blue Check Shirt",
+    "intro": "Light blue checks fresh vibe.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img12.png",
+    "name": "Maroon & Black Check Shirt",
+    "intro": "Bold maroon-black casual wear.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img13.png",
+    "name": "White & Black Check Shirt",
+    "intro": "Classic monochrome check pattern.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img14.png",
+    "name": "Beige Check Shirt",
+    "intro": "Neutral beige checked casual shirt.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img15.png",
+    "name": "Green & Blue Plaid Shirt",
+    "intro": "Cool green-blue checked style.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img16.png",
+    "name": "Dark Grey Check Shirt",
+    "intro": "Minimal dark grey checks look.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img17.png",
+    "name": "Orange & Black Check Shirt",
+    "intro": "Bright orange checks casual fit.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img18.png",
+    "name": "Light Brown Plaid Shirt",
+    "intro": "Soft brown checked cotton style.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img19.png",
+    "name": "Purple & White Check Shirt",
+    "intro": "Unique purple checks casual wear.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/20.png",
+    "name": "Black & Red Flannel Shirt",
+    "intro": "Warm flannel red-black checks.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img21.png",
+    "name": "Teal & Grey Check Shirt",
+    "intro": "Trendy teal-grey casual plaid.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img22.png",
+    "name": "Dark Blue Check Shirt",
+    "intro": "Rich dark blue check pattern.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img23.png",
+    "name": "White & Green Check Shirt",
+    "intro": "Fresh green-white casual wear.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img24.png",
+    "name": "Wine Red Check Shirt",
+    "intro": "Elegant wine-red checked shirt.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img25.png",
+    "name": "Charcoal Check Shirt",
+    "intro": "Smart charcoal grey checks style.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img26.png",
+    "name": "Yellow & Blue Plaid Shirt",
+    "intro": "Vibrant yellow-blue checked design.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img27.png",
+    "name": "Light Grey Check Shirt",
+    "intro": "Soft grey subtle checks design.",
+    "price": 2399 
+  },
+  {
+    "img": "CheckShirt/img28.png",
+    "name": "Dark Brown Check Shirt",
+    "intro": "Classic dark brown checks fit.",
+    "price": 2699 
+  },
+  {
+    "img": "CheckShirt/img29.png",
+    "name": "Pink & White Check Shirt",
+    "intro": "Fresh pink-white checked casual style.",
+    "price": 2499 
+  },
+  {
+    "img": "CheckShirt/img30.png",
+    "name": "Turquoise Check Shirt",
+    "intro": "Trendy turquoise casual checks.",
+    "price": 2599 
+  },
+  {
+    "img": "CheckShirt/img31.png",
+    "name": "Midnight Black Check Shirt",
+    "intro": "Deep black subtle check design.",
+    "price": 2699 
+  }
+]

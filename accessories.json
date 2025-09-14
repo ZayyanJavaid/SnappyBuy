@@ -1,0 +1,194 @@
+[
+  {
+    "img": "Accessories/img1.png",
+    "name": "Classic Leather Strap Watch",
+    "intro": "Timeless brown leather wristwatch.",
+    "price": 6499
+  },
+  {
+    "img": "Accessories/img2.png",
+    "name": "Black Beaded Bracelet",
+    "intro": "Trendy black beads wristwear.",
+    "price": 1599
+  },
+  {
+    "img": "Accessories/img3.png",
+    "name": "Silver Mesh Chain Watch",
+    "intro": "Modern stainless steel mesh design.",
+    "price": 7299
+  },
+  {
+    "img": "Accessories/img4.png",
+    "name": "Minimal Gold Chain",
+    "intro": "Simple daily wear gold chain.",
+    "price": 2799
+  },
+  {
+    "img": "Accessories/img5.png",
+    "name": "Rose Gold Bracelet Watch",
+    "intro": "Elegant rose gold wristwatch style.",
+    "price": 7999
+  },
+  {
+    "img": "Accessories/img6.png",
+    "name": "Silver Link Bracelet",
+    "intro": "Polished silver chain bracelet.",
+    "price": 2299
+  },
+  {
+    "img": "Accessories/img7.png",
+    "name": "Round Dial Casual Watch",
+    "intro": "Classic casual dial wristwatch.",
+    "price": 5699
+  },
+  {
+    "img": "Accessories/img8.png",
+    "name": "Diamond Cut Ring",
+    "intro": "Sparkling diamond cut finger ring.",
+    "price": 3899
+  },
+  {
+    "img": "Accessories/img9.png",
+    "name": "Gold Hoop Earrings",
+    "intro": "Trendy golden hoop earrings.",
+    "price": 2499
+  },
+  {
+    "img": "Accessories/img10.png",
+    "name": "Stud Pearl Tops",
+    "intro": "Elegant white pearl stud tops.",
+    "price": 1999
+  },
+  {
+    "img": "Accessories/img11.png",
+    "name": "Silver Drop Earrings",
+    "intro": "Stylish silver dangling earrings.",
+    "price": 2299
+  },
+  {
+    "img": "Accessories/img12.png",
+    "name": "Charm Pendant Chain",
+    "intro": "Cute pendant necklace chain style.",
+    "price": 2799
+  },
+  {
+    "img": "Accessories/img13.png",
+    "name": "Minimal Black Watch",
+    "intro": "Simple black strap modern watch.",
+    "price": 5999
+  },
+  {
+    "img": "Accessories/img14.png",
+    "name": "Gold Plated Bangle",
+    "intro": "Traditional gold plated bracelet.",
+    "price": 3499
+  },
+  {
+    "img": "Accessories/img15.png",
+    "name": "Stone Stud Earrings",
+    "intro": "Tiny gemstone studded tops.",
+    "price": 1899
+  },
+  {
+    "img": "Accessories/img16.png",
+    "name": "Silver Band Ring",
+    "intro": "Minimal polished silver finger ring.",
+    "price": 1699
+  },
+  {
+    "img": "Accessories/img17.png",
+    "name": "Classic Chain Bracelet",
+    "intro": "Everyday stainless steel bracelet.",
+    "price": 2099
+  },
+  {
+    "img": "Accessories/img18.png",
+    "name": "Blue Dial Fashion Watch",
+    "intro": "Trendy blue dial wristwatch.",
+    "price": 6899
+  },
+  {
+    "img": "Accessories/img19.png",
+    "name": "Crystal Charm Chain",
+    "intro": "Delicate chain with crystal charm.",
+    "price": 2399
+  },
+  {
+    "img": "Accessories/img20.png",
+    "name": "Gold Heart Pendant",
+    "intro": "Romantic gold heart chain pendant.",
+    "price": 3299
+  },
+  {
+    "img": "Accessories/img21.png",
+    "name": "Stud Diamond Tops",
+    "intro": "Tiny diamond stud earrings.",
+    "price": 4599
+  },
+  {
+    "img": "Accessories/img22.png",
+    "name": "Brown Leather Bracelet",
+    "intro": "Rustic brown leather wrist band.",
+    "price": 1799
+  },
+  {
+    "img": "Accessories/img23.png",
+    "name": "Silver Wrist Chain",
+    "intro": "Sleek everyday silver wrist chain.",
+    "price": 1999
+  },
+  {
+    "img": "Accessories/img24.png",
+    "name": "Classic Analog Watch",
+    "intro": "Elegant white dial analog style.",
+    "price": 6399
+  },
+  {
+    "img": "Accessories/img25.png",
+    "name": "Gold Ring Band",
+    "intro": "Traditional plain gold ring.",
+    "price": 2899
+  },
+  {
+    "img": "Accessories/img26.png",
+    "name": "Turquoise Stone Tops",
+    "intro": "Unique turquoise gemstone studs.",
+    "price": 2199
+  },
+  {
+    "img": "Accessories/img27.png",
+    "name": "Silver Hoop Earrings",
+    "intro": "Trendy silver hoop design.",
+    "price": 2099
+  },
+  {
+    "img": "Accessories/img28.png",
+    "name": "Black Dial Watch",
+    "intro": "Bold black dial leather strap.",
+    "price": 6799
+  },
+  {
+    "img": "Accessories/img29.png",
+    "name": "Rose Gold Chain",
+    "intro": "Delicate rose gold necklace.",
+    "price": 2999
+  },
+  {
+    "img": "Accessories/img30.png",
+    "name": "Engraved Cuff Bracelet",
+    "intro": "Stylish engraved metal cuff.",
+    "price": 2599
+  },
+  {
+    "img": "Accessories/img31.png",
+    "name": "Gemstone Stud Ring",
+    "intro": "Colorful gemstone statement ring.",
+    "price": 3799
+  },
+  {
+    "img": "Accessories/img32.png",
+    "name": "Elegant Gold Tops",
+    "intro": "Minimal golden daily wear studs.",
+    "price": 1699
+  }
+]

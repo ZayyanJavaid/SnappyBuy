@@ -1,0 +1,146 @@
+[
+    {
+        "img": "allProduct/img1.png",
+        "name": "Rose Gold Bracelet Watch",
+        "intro": "Elegant rose gold wristwatch style.",
+        "price": 7999
+    },
+    {
+        "img": "allProduct/img2.png",
+        "name": "Minimal Gold Chain",
+        "intro": "Simple daily wear gold chain.",
+        "price": 2799
+    },
+    {
+        "img": "allProduct/img3.png",
+        "name": "Black Beaded Bracelet",
+        "intro": "Trendy black beads wristwear.",
+        "price": 1599
+    },
+    {
+        "img": "allProduct/img4.png",
+        "name": "Camo Army Jacket",
+        "intro": "Camouflage print with durable fit.",
+        "price": 4999
+    },
+    {
+        "img": "allProduct/img5.png",
+        "name": "Winter Sherpa Denim Jacket",
+        "intro": "Denim with cozy sherpa lining.",
+        "price": 5799
+    },
+    {
+        "img": "allProduct/img6.png",
+        "name": "Smoke Black Rain Jacket",
+        "intro": "Waterproof sleek rainy-day style.",
+        "price": 4299
+    },
+    {
+        "img": "allProduct/img7.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "allProduct/img8.png",
+        "name": "Denim Drift Baggy Fit",
+        "intro": "Chill vibe, modern baggy cut.",
+        "price": 2699
+    },
+    {
+        "img": "allProduct/img9.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "allProduct/img10.png",
+        "name": "Denim Blue Cap",
+        "intro": "Trendy denim fabric casual cap.",
+        "price": 2299
+    },
+    {
+        "img": "allProduct/img11.png",
+        "name": "Black Snapback Cap",
+        "intro": "Adjustable flat brim snapback cap.",
+        "price": 2499
+    },
+    {
+        "img": "allProduct/img12.png",
+        "name": "Winter Wool Beanie",
+        "intro": "Warm woolen beanie for cold days.",
+        "price": 1899
+    },
+    {
+        "img": "allProduct/img13.png",
+        "name": "Heavy Wool Shawl",
+        "intro": "Thick heavy woolen winter wrap.",
+        "price": 5699
+    },
+    {
+        "img": "allProduct/img14.png",
+        "name": "Printed Silk Shawl",
+        "intro": "Vibrant printed silk evening wear.",
+        "price": 6599
+    },
+    {
+        "img": "allProduct/img15.png",
+        "name": "Handwoven Woolen Shawl",
+        "intro": "Artisan handwoven pure wool shawl.",
+        "price": 7499
+    },
+    {
+        "img": "allProduct/img16.png",
+        "name": "Charcoal Check Shirt",
+        "intro": "Smart charcoal grey checks style.",
+        "price": 2599
+    },
+    {
+        "img": "allProduct/img17.png",
+        "name": "Yellow & Blue Plaid Shirt",
+        "intro": "Vibrant yellow-blue checked design.",
+        "price": 2499
+    },
+    {
+        "img": "allProduct/img18.png",
+        "name": "Light Grey Check Shirt",
+        "intro": "Soft grey subtle checks design.",
+        "price": 2399
+    },
+    {
+        "img": "allProduct/img19.png",
+        "name": "Wine Red T-Shirt",
+        "intro": "Elegant wine red plain wear.",
+        "price": 1399
+    },
+    {
+        "img": "allProduct/img20.png",
+        "name": "Pearl White T-Shirt",
+        "intro": "Bright pearl plain soft cotton.",
+        "price": 1299
+    },
+    {
+        "img": "allProduct/img21.png",
+        "name": "Midnight Black T-Shirt",
+        "intro": "Deep black plain modern fit.",
+        "price": 1399
+    },
+    {
+        "img": "allProduct/img22.png",
+        "name": "Classic White Sneakers",
+        "intro": "Timeless white sneakers for daily wear.",
+        "price": 5499
+    },
+    {
+        "img": "allProduct/img23.png",
+        "name": "Black Leather Loafers",
+        "intro": "Elegant black leather slip-ons.",
+        "price": 7299
+    },
+    {
+        "img": "allProduct/img24.png",
+        "name": "Brown Suede Boots",
+        "intro": "Stylish suede boots winter ready.",
+        "price": 8499
+    }
+]

@@ -1,0 +1,194 @@
+[
+    {
+        "img": "Jacket/img1.png",
+        "name": "Urban Edge Bomber Jacket",
+        "intro": "Street-style bomber with bold design.",
+        "price": 4499 
+    },
+    {
+        "img": "Jacket/img2.png",
+        "name": "Classic Black Leather Jacket",
+        "intro": "Timeless biker-inspired sleek leather.",
+        "price": 8999 
+    },
+    {
+        "img": "Jacket/img3.png",
+        "name": "Stone Grey Denim Jacket",
+        "intro": "Casual denim with rugged charm.",
+        "price": 3799 
+    },
+    {
+        "img": "Jacket/img4.png",
+        "name": "Puffer Chill Winter Jacket",
+        "intro": "Warm, lightweight, ultra-comfy fit.",
+        "price": 5499 
+    },
+    {
+        "img": "Jacket/img5.png",
+        "name": "Vintage Brown Suede Jacket",
+        "intro": "Classic suede with retro vibes.",
+        "price": 7499 
+    },
+    {
+        "img": "Jacket/img6.png",
+        "name": "Storm Breaker Wind Jacket",
+        "intro": "Lightweight, water-resistant everyday wear.",
+        "price": 4199 
+    },
+    {
+        "img": "Jacket/img7.png",
+        "name": "Midnight Navy Bomber Jacket",
+        "intro": "Deep navy tone with urban cut.",
+        "price": 4699 
+    },
+    {
+        "img": "Jacket/img8.png",
+        "name": "Frost White Puffer Jacket",
+        "intro": "Winter-ready, soft padded comfort.",
+        "price": 5899 
+    },
+    {
+        "img": "Jacket/img9.png",
+        "name": "Charcoal Hoodie Jacket",
+        "intro": "Casual hoodie-style jacket comfort.",
+        "price": 3999 
+    },
+    {
+        "img": "Jacket/img10.png",
+        "name": "Denim Patchwork Jacket",
+        "intro": "Trendy denim with patch detail.",
+        "price": 4299 
+    },
+    {
+        "img": "Jacket/img11.png",
+        "name": "Jet Black Varsity Jacket",
+        "intro": "Sporty look, retro varsity style.",
+        "price": 4799 
+    },
+    {
+        "img": "Jacket/img12.png",
+        "name": "Ash Brown Trench Coat",
+        "intro": "Sophisticated long trench style.",
+        "price": 6999 
+    },
+    {
+        "img": "Jacket/img13.png",
+        "name": "Olive Green Field Jacket",
+        "intro": "Military-inspired rugged outdoor look.",
+        "price": 5299 
+    },
+    {
+        "img": "Jacket/img14.png",
+        "name": "Cloud Grey Overcoat",
+        "intro": "Elegant overcoat for classy styling.",
+        "price": 7199 
+    },
+    {
+        "img": "Jacket/img15.png",
+        "name": "Retro Blue Track Jacket",
+        "intro": "Sporty retro-inspired slim jacket.",
+        "price": 3699 
+    },
+    {
+        "img": "Jacket/img16.png",
+        "name": "Camo Army Jacket",
+        "intro": "Camouflage print with durable fit.",
+        "price": 4999 
+    },
+    {
+        "img": "Jacket/img17.png",
+        "name": "Winter Sherpa Denim Jacket",
+        "intro": "Denim with cozy sherpa lining.",
+        "price": 5799 
+    },
+    {
+        "img": "Jacket/img18.png",
+        "name": "Smoke Black Rain Jacket",
+        "intro": "Waterproof sleek rainy-day style.",
+        "price": 4299 
+    },
+    {
+        "img": "Jacket/img19.png",
+        "name": "Coffee Brown Biker Jacket",
+        "intro": "Rugged biker cut, soft leather.",
+        "price": 8499 
+    },
+    {
+        "img": "Jacket/img20.png",
+        "name": "Ice Blue Puffer Jacket",
+        "intro": "Cool tone with winter warmth.",
+        "price": 5499 
+    },
+    {
+        "img": "Jacket/img21.png",
+        "name": "Steel Grey Quilted Jacket",
+        "intro": "Light quilt with modern cut.",
+        "price": 4999 
+    },
+    {
+        "img": "Jacket/img22.png",
+        "name": "Vintage Varsity Letterman Jacket",
+        "intro": "Retro varsity with bold letters.",
+        "price": 5299 
+    },
+    {
+        "img": "Jacket/img23.png",
+        "name": "Deep Maroon Bomber Jacket",
+        "intro": "Bold maroon with casual vibes.",
+        "price": 4699 
+    },
+    {
+        "img": "Jacket/img24.png",
+        "name": "Royal Blue Windbreaker",
+        "intro": "Sporty lightweight running jacket.",
+        "price": 3899 
+    },
+    {
+        "img": "Jacket/img25.png",
+        "name": "Faded Khaki Safari Jacket",
+        "intro": "Utility pockets with adventure style.",
+        "price": 5399 
+    },
+    {
+        "img": "Jacket/img26.png",
+        "name": "Matte Black Puffer Jacket",
+        "intro": "Minimal black winter puffer.",
+        "price": 5799 
+    },
+    {
+        "img": "Jacket/img27.png",
+        "name": "Beige Longline Coat",
+        "intro": "Sleek, long coat for elegance.",
+        "price": 7299 
+    },
+    {
+        "img": "Jacket/img28.png",
+        "name": "Retro Striped Track Jacket",
+        "intro": "Throwback sporty striped jacket.",
+        "price": 3699 
+    },
+    {
+        "img": "Jacket/img29.png",
+        "name": "Tan Brown Bomber Jacket",
+        "intro": "Soft brown tone, stylish cut.",
+        "price": 4799 
+    },
+    {
+        "img": "Jacket/img30.png",
+        "name": "Winter Fleece Zip Jacket",
+        "intro": "Cozy fleece with zipper front.",
+        "price": 3999 
+    },
+    {
+        "img": "Jacket/img31.png",
+        "name": "Graphite Grey Puffer Jacket",
+        "intro": "Dark grey winter puffer warmth.",
+        "price": 5699 
+    },
+    {
+        "img": "Jacket/img32.png",
+        "name": "Classic Black Overcoat",
+        "intro": "Elegant long black winter coat.",
+        "price": 7499 
+    }
+]

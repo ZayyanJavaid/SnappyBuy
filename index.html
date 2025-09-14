@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="shortcut icon" href="favIcon/favIcon.JPG" type="image/x-icon">
+    <!-- AOS cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- end cdn link -->
+    <link rel="stylesheet" href="style.css">
+    <title>SnappyBuy | Official Store</title>
+</head>
+
+<body>
+    <nav>
+        <div class="navLeft">
+            <div class="logo">
+                <img src="images/logo1.JPG" alt="">
+            </div>
+            <ul>
+                <li><a href="#" onclick="touch ()" class="active">Home</a></li>
+                <li><a href="product.html" onclick="touch ()">Product</a></li>
+                <li><a href="blogs.html " onclick="touch ()">Blogs</a></li>
+                <li><a href="#" onclick="touch ()">Contact</a></li>
+            </ul>
+        </div>
+        <div class="navRight">
+            <i class="fa-solid fa-magnifying-glass" id="search"></i>
+            <i class="fa-solid fa-basket-shopping"></i>
+            <i class="fa-solid fa-bars bars"></i>
+            <i class="fa-solid fa-xmark xmark"></i>
+        </div>
+    </nav>
+
+    <div class="mainSection" id="home">
+        <div class="mainSectionContent">
+            <h1 data-aos="fade-right" data-aos-duration="1000">Your one-stop shop for trendy <br class="br"> clothing
+            </h1>
+            <p data-aos="fade-left" data-aos-duration="1000">Browse by category, brands, or latest trends!</p>
+            <div class="inputField">
+                <input type="text" placeholder="Search" id="input" data-aos="fade-up" data-aos-duration="1000">
+                <button class="mainSectionButton" data-aos="fade-down" data-aos-duration="1000">
+                    Search
+                </button>
+            </div>
+
+        </div>
+        <div class="mainSectionImage">
+            <img src="images/cc.JPG" alt="">
+        </div>
+    </div>
+
+    <h1 class="category" id="category">Categories</h1>
+
+    <div class="categories">
+        <div class="categoryChild child1" data-aos="fade-left" data-aos-duration="1000">
+            <h3 class="categoriesContent">Men's</h3>
+        </div>
+        <div class="categoryChild child2" data-aos="fade-right" data-aos-duration="1000">
+            <h3 class="categoriesContent">Women's</h3>
+        </div>
+        <div class="categoryChild child3" data-aos="fade-left" data-aos-duration="1000">
+            <h3 class="categoriesContent">Kid's</h3>
+        </div>
+        <div class="categoryChild child4" data-aos="fade-right" data-aos-duration="1000">
+            <h3 class="categoriesContent">Accessorie</h3>
+        </div>
+        <div class="categoryChild child5" data-aos="fade-left" data-aos-duration="1000">
+            <h3 class="categoriesContent">Footwear</h3>
+        </div>
+        <div class="categoryChild child6" data-aos="fade-right" data-aos-duration="1000">
+            <h3 class="categoriesContent">Activewear</h3>
+        </div>
+    </div>
+
+    <div class="containerOne">
+        <div class="left">
+            <div class="cont">
+                <div class="head">
+                    <h2>Special Effects</h2>
+                </div>
+            </div>
+            <div class="containerOneImage">
+                <div class="Leftimg1" data-aos="fade-in" data-aos-duration="1500">
+                    <div class="headingg">
+                        <h3>Stylish</h3>
+                        <p>by</p>
+                    </div>
+                    <div class="offer">
+                        <p class="per">20%</p>
+                        <p class="off">off</p>
+                    </div>
+                    <div class="leftOneBtn">
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+                <div class="Leftimg2" data-aos="fade-in" data-aos-duration="1500">
+                    <div class="headingg2">
+                        <h3>New Arrivals!</h3>
+                        <p>discover the product</p>
+                    </div>
+                    <div class="immg">
+                        <img src="images/newArrival.png" alt="">
+                    </div>
+                    <div class="offer2">
+                        <p class="per">20%</p>
+                        <p class="off">off</p>
+                    </div>
+                    <div class="leftOneBtn2">
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="head">
+                <div class="cont">
+                    <div class="word" id="trendingproduct">
+                        <h2>Trending Product</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="rightImages">
+                <div class="box1" data-aos="fade-down" data-aos-duration="1500">
+                    <div class="boxes">
+                        <img src="trendingProduct/img1.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Patchwork Jackets</h3>
+                                <i class="fa-solid fa-heart heart heartIcon"></i>
+                            </div>
+                            <h4>Rs. 3499</h4>
+                        </div>
+                    </div>
+                    <div class="boxes" data-aos="fade-right" data-aos-duration="1000">
+                        <img src="trendingProduct/img2.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Suede Loafers & Statement Shoes</h3>
+                                <i class="fa-solid fa-heart heart heartIconTwo"></i>
+                            </div>
+                            <h4>Rs. 1299</h4>
+                        </div>
+                    </div>
+                    <div class="boxes" data-aos="fade-down" data-aos-duration="1500">
+                        <img src="trendingProduct/img3.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Neutral-Tone Jeans</h3>
+                                <i class="fa-solid fa-heart heart heartIconThree"></i>
+                            </div>
+                            <h4>Rs. 1699</h4>
+                        </div>
+                    </div>
+                    <div class="boxes" data-aos="fade-right" data-aos-duration="1500">
+                        <img src="trendingProduct/img4.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Accessories</h3>
+                                <i class="fa-solid fa-heart heart heartIconFour"></i>
+                            </div>
+                            <h4>Rs. 899</h4>
+                        </div>
+                    </div>
+                    <div class="boxes" data-aos="fade-left" data-aos-duration="1500">
+                        <img src="trendingProduct/img5.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Thigh-High & Square-Toe Boots</h3>
+                                <i class="fa-solid fa-heart heart heartIconFive"></i>
+                            </div>
+                            <h4>Rs. 1999</h4>
+                        </div>
+                    </div>
+                    <div class="boxes" data-aos="fade-right" data-aos-duration="1500">
+                        <img src="trendingProduct/img6.png" alt="">
+                        <div class="boxesContent">
+                            <div class="heart">
+                                <h3>Slouchy Hobo Bags</h3>
+                                <i class="fa-solid fa-heart heart heartIconSix"></i>
+                            </div>
+                            <h4>Rs. 2399</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="head marginTop">
+                <div class="cont">
+                    <div class="word" id="popularcateg">
+                        <h2>Popular Category</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="popularCategory">
+                <div class="popularCategoryCard Mens" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="popularCategoryChild">
+                        <h2>Men's Clothing</h2>
+                        <p>Lorem ipsum dolor sit amet,</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+                <div class="popularCategoryCard Womens" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="popularCategoryChild">
+                        <h2>Women's Clothing</h2>
+                        <p>Lorem ipsum dolor sit amet,</p>
+                        <button>Shop Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="blogs" id="blogs">
+        <div class="blogsItems">
+            <div class="blogsh1">
+                <h1>Our Blogs</h1>
+            </div>
+            <div class="blogsImg">
+                <div class=" blogsImage" data-aos="fade-down" data-aos-duration="1000">
+                    <div class="blogsImage1">
+
+                    </div>
+                    <div class="blogsImageContent">
+                        <div class="blogsImageAlphabet">
+                            <h4>Top 10 Fashion Trends This Season</h4>
+                            <p>Latest styles dominating fashion worldwide this season.</p>
+                        </div>
+                        <div class="profile-links">
+                            <div class="blogsCreaterProfile">
+                                <div class="profile1"></div>
+                                <p>lorem</p>
+                            </div>
+                            <a href="" class="link-btn">click here</a>
+                        </div>
+                    </div>
+                </div>
+                <div class=" blogsImage" data-aos="fade-up" data-aos-duration="1200">
+                    <div class="blogsImage2">
+
+                    </div>
+                    <div class="blogsImageContent">
+                        <div class="blogsImageAlphabet">
+                            <h4>How to Style Jeans for Every Occasion</h4>
+                            <p>Different jeans looks perfect for every casual occasion.</p>
+                        </div>
+                        <div class="profile-links">
+                            <div class="blogsCreaterProfile">
+                                <div class="profile2"></div>
+                                <p>lorem</p>
+                            </div>
+                            <a href="" class="link-btn">click here</a>
+                        </div>
+                    </div>
+                </div>
+                <div class=" blogsImage" data-aos="fade-down" data-aos-duration="1400">
+                    <div class="blogsImage3">
+
+                    </div>
+                    <div class="blogsImageContent">
+                        <div class="blogsImageAlphabet">
+                            <h4>Essential Wardrobe Staples You Must Own</h4>
+                            <p>Timeless clothing essentials every wardrobe must definitely include.</p>
+                        </div>
+                        <div class="profile-links">
+                            <div class="blogsCreaterProfile">
+                                <div class="profile3"></div>
+                                <p>lorem</p>
+                            </div>
+                            <a href="" class="link-btn">click here</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footerLogo">
+            <img src="images/logo1.JPG" alt="">
+        </div>
+        <div class="footerLinks">
+            <div class="footerProduct hello1">
+                <div class="productName">
+                    <h2 class="hh">Home</h2>
+                </div>
+                <div class="pr">
+                    <p><a href="#home">Home</a></p>
+                    <p><a href="#category">Category</a></p>
+                    <p><a href="#trendingproduct">Trending Procudt</a></p>
+                    <p><a href="#popularcateg">Popular Product</a></p>
+                    <p><a href="#blogs">Blogs</a></p>
+                </div>
+            </div>
+            <div class="footerProduct hello2">
+                <div class="productName">
+                    <h2>Categories</h2>
+                </div>
+                <div class="pr">
+                    <p><a href="product.html">Beggy jeans</a></p>
+                    <p><a href="product.html">Jackets</a></p>
+                    <p><a href="product.html">Jeans</a></p>
+                    <p><a href="product.html">T-Shirt</a></p>
+                    <p><a href="product.html">Accessories</a></p>
+                    <p><a href="product.html">Shawls</a></p>
+                    <p><a href="product.html">Shoes</a></p>
+                    <p><a href="product.html">Caps</a></p>
+                </div>
+            </div>
+            <div class="footerProduct hello3">
+                <div class="productName">
+                    <h2 class="hhh">Blogs</h2>
+                </div>
+                <div class="pr">
+                    <p><a href="">Pent</a></p>
+                    <p><a href="">Shirt</a></p>
+                    <p><a href="">Jackets</a></p>
+                    <p><a href="">T-Shirt</a></p>
+                    <p><a href="">Jewelry</a></p>
+                    <p><a href="">Accessorie</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,194 @@
+[
+  {
+    "img": "shawls/img1.png",
+    "name": "Classic Woolen Shawl",
+    "intro": "Warm wool shawl for winter wear.",
+    "price": 4499
+  },
+  {
+    "img": "shawls/img2.png",
+    "name": "Handmade Pashmina Shawl",
+    "intro": "Luxurious soft handmade pashmina piece.",
+    "price": 9999
+  },
+  {
+    "img": "shawls/img3.png",
+    "name": "Embroidered Kashmiri Shawl",
+    "intro": "Traditional Kashmiri embroidery design.",
+    "price": 8499
+  },
+  {
+    "img": "shawls/img4.png",
+    "name": "Silk Evening Shawl",
+    "intro": "Elegant silk shawl for parties.",
+    "price": 5699
+  },
+  {
+    "img": "shawls/img5.png",
+    "name": "Plain Cotton Shawl",
+    "intro": "Light cotton shawl for daily use.",
+    "price": 2299
+  },
+  {
+    "img": "shawls/img6.png",
+    "name": "Winter Fleece Shawl",
+    "intro": "Soft fleece warm shawl comfort.",
+    "price": 3199
+  },
+  {
+    "img": "shawls/img7.png",
+    "name": "Cashmere Wool Shawl",
+    "intro": "Luxurious pure cashmere fabric shawl.",
+    "price": 10999
+  },
+  {
+    "img": "shawls/img8.png",
+    "name": "Designer Net Shawl",
+    "intro": "Stylish net shawl for occasions.",
+    "price": 4999
+  },
+  {
+    "img": "shawls/img9.png",
+    "name": "Checkered Wool Shawl",
+    "intro": "Trendy check design wool shawl.",
+    "price": 3899
+  },
+  {
+    "img": "shawls/img10.png",
+    "name": "Striped Cotton Shawl",
+    "intro": "Casual striped cotton lightweight piece.",
+    "price": 2599
+  },
+  {
+    "img": "shawls/img11.png",
+    "name": "Velvet Evening Shawl",
+    "intro": "Premium velvet shawl for parties.",
+    "price": 7499
+  },
+  {
+    "img": "shawls/img12.png",
+    "name": "Handloom Khadi Shawl",
+    "intro": "Traditional handwoven khadi cotton shawl.",
+    "price": 2799
+  },
+  {
+    "img": "shawls/img13.png",
+    "name": "Floral Print Shawl",
+    "intro": "Colorful floral print soft fabric.",
+    "price": 3599
+  },
+  {
+    "img": "shawls/img14.png",
+    "name": "Woolen Embroidered Shawl",
+    "intro": "Warm wool shawl with fine embroidery.",
+    "price": 5999
+  },
+  {
+    "img": "shawls/img15.png",
+    "name": "Luxury Pashmina Shawl",
+    "intro": "Elegant premium quality pashmina wrap.",
+    "price": 12499
+  },
+  {
+    "img": "shawls/img16.png",
+    "name": "Casual Daily Wear Shawl",
+    "intro": "Simple design everyday cotton shawl.",
+    "price": 1999
+  },
+  {
+    "img": "shawls/img17.png",
+    "name": "Silk Blend Shawl",
+    "intro": "Lightweight silk blend formal wear.",
+    "price": 4599
+  },
+  {
+    "img": "shawls/img18.png",
+    "name": "Winter Wool Muffler Shawl",
+    "intro": "Wool muffler style unisex shawl.",
+    "price": 2999
+  },
+  {
+    "img": "shawls/img19.png",
+    "name": "Tie-Dye Cotton Shawl",
+    "intro": "Trendy tie-dye casual cotton shawl.",
+    "price": 2499
+  },
+  {
+    "img": "shawls/img20.png",
+    "name": "Hand Embroidered Shawl",
+    "intro": "Hand embroidery on soft fabric.",
+    "price": 6799
+  },
+  {
+    "img": "shawls/img21.png",
+    "name": "Party Net Shawl",
+    "intro": "Shimmery net shawl for festive look.",
+    "price": 5299
+  },
+  {
+    "img": "shawls/img22.png",
+    "name": "Silk Banarasi Shawl",
+    "intro": "Traditional banarasi silk elegant piece.",
+    "price": 7999
+  },
+  {
+    "img": "shawls/img23.png",
+    "name": "Plain Wool Wrap Shawl",
+    "intro": "Simple warm plain woolen shawl.",
+    "price": 3699
+  },
+  {
+    "img": "shawls/img24.png",
+    "name": "Designer Printed Shawl",
+    "intro": "Modern digital printed fashion shawl.",
+    "price": 3999
+  },
+  {
+    "img": "shawls/img25.png",
+    "name": "Cotton Embroidered Shawl",
+    "intro": "Delicate embroidery on soft cotton.",
+    "price": 2899
+  },
+  {
+    "img": "shawls/img26.png",
+    "name": "Cashmere Embroidered Shawl",
+    "intro": "Luxury cashmere with detailed embroidery.",
+    "price": 11499
+  },
+  {
+    "img": "shawls/img27.png",
+    "name": "Georgette Evening Shawl",
+    "intro": "Lightweight georgette semi-formal shawl.",
+    "price": 4699
+  },
+  {
+    "img": "shawls/img28.png",
+    "name": "Heavy Wool Shawl",
+    "intro": "Thick heavy woolen winter wrap.",
+    "price": 5699
+  },
+  {
+    "img": "shawls/img29.png",
+    "name": "Printed Silk Shawl",
+    "intro": "Vibrant printed silk evening wear.",
+    "price": 6599
+  },
+  {
+    "img": "shawls/img30.png",
+    "name": "Handwoven Woolen Shawl",
+    "intro": "Artisan handwoven pure wool shawl.",
+    "price": 7499
+  },
+  {
+    "img": "shawls/img31.png",
+    "name": "Casual Striped Shawl",
+    "intro": "Light striped cotton casual wear.",
+    "price": 2399
+  },
+  {
+    "img": "shawls/img32.png",
+    "name": "Luxury Velvet Embroidered Shawl",
+    "intro": "Heavy velvet with premium embroidery.",
+    "price": 9999
+  }
+]

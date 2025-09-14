@@ -1,0 +1,182 @@
+[
+    {
+        "img": "beggyJeans/img1.png",
+        "name": "Urban Drift Baggy Jeans",
+        "intro": "Effortless streetwear with modern vibes.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img2.png",
+        "name": "Classic Blue Loose Fit",
+        "intro": "Timeless denim with relaxed comfort.",
+        "price": 2499
+    },
+    {
+        "img": "beggyJeans/img3.png",
+        "name": "Retro Wash Baggy Denim",
+        "intro": "Vintage wash for everyday style.",
+        "price": 2799
+    },
+    {
+        "img": "beggyJeans/img4.png",
+        "name": "Stone Fade Baggy Jeans",
+        "intro": "Light faded denim, casual perfection.",
+        "price": 2699
+    },
+    {
+        "img": "beggyJeans/img5.png",
+        "name": "Blackout Wide Leg Jeans",
+        "intro": "Bold black with roomy fit.",
+        "price": 2999
+    },
+    {
+        "img": "beggyJeans/img6.png",
+        "name": "Ash Grey Street Jeans",
+        "intro": "Trendy grey tone, baggy finish.",
+        "price": 2699
+    },
+    {
+        "img": "beggyJeans/img7.png",
+        "name": "Skyline Blue Baggy Denim",
+        "intro": "Fresh blue shade, ultimate comfort.",
+        "price": 2599
+    },
+    {
+        "img": "beggyJeans/img8.png",
+        "name": "Ripped Edge Baggy Jeans",
+        "intro": "Edgy distressed look with attitude.",
+        "price": 3199
+    },
+    {
+        "img": "beggyJeans/img9.png",
+        "name": "Oversized Stone Wash Denim",
+        "intro": "Relaxed fit with soft wash.",
+        "price": 2799
+    },
+    {
+        "img": "beggyJeans/img10.png",
+        "name": "Charcoal Relaxed Fit Jeans",
+        "intro": "Dark tone with modern cut.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img11.png",
+        "name": "Vintage Black Baggy Denim",
+        "intro": "Old-school vibe, sleek comfort.",
+        "price": 2999
+    },
+    {
+        "img": "beggyJeans/img12.png",
+        "name": "Ocean Wash Loose Jeans",
+        "intro": "Cool ocean fade, roomy fit.",
+        "price": 2599
+    },
+    {
+        "img": "beggyJeans/img13.png",
+        "name": "Urban Cargo Baggy Jeans",
+        "intro": "Utility pockets, street-style edge.",
+        "price": 3499
+    },
+    {
+        "img": "beggyJeans/img14.png",
+        "name": "Classic Indigo Baggy Fit",
+        "intro": "Deep indigo tone, pure comfort.",
+        "price": 2799
+    },
+    {
+        "img": "beggyJeans/img15.png",
+        "name": "Dusty Grey Wide Jeans",
+        "intro": "Soft grey wash, oversized look.",
+        "price": 2699
+    },
+    {
+        "img": "beggyJeans/img16.png",
+        "name": "Bleach Wash Baggy Denim",
+        "intro": "Faded bleach tone, relaxed fit.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img17.png",
+        "name": "Grunge Black Baggy Fit",
+        "intro": "Rock-inspired, loose and stylish.",
+        "price": 3099
+    },
+    {
+        "img": "beggyJeans/img17.png",
+        "name": "Ice Blue Baggy Jeans",
+        "intro": "Light denim, super casual vibes.",
+        "price": 2499
+    },
+    {
+        "img": "beggyJeans/img18.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img19.png",
+        "name": "Loose Cargo Denim Black",
+        "intro": "Street cargo fit with extra space.",
+        "price": 3299
+    },
+    {
+        "img": "beggyJeans/img20.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img21.png",
+        "name": "Earthy Brown Baggy Denim",
+        "intro": "Unique brown tone, rare style.",
+        "price": 3099
+    },
+    {
+        "img": "beggyJeans/img22.png",
+        "name": "Cloud Fade Loose Jeans",
+        "intro": "Light cloudy wash, trendy fit.",
+        "price": 2799
+    },
+    {
+        "img": "beggyJeans/img23.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img24.png",
+        "name": "Denim Drift Baggy Fit",
+        "intro": "Chill vibe, modern baggy cut.",
+        "price": 2699
+    },
+    {
+        "img": "beggyJeans/img25.png",
+        "name": "Classic Blue Baggy Jeans",
+        "intro": "Classic blue tone, timeless style.",
+        "price": 2899
+    },
+    {
+        "img": "beggyJeans/img26.png",
+        "name": "Faded Black Wide Jeans",
+        "intro": "Vintage fade with roomy comfort.",
+        "price": 2999
+    },
+    {
+        "img": "beggyJeans/img27.png",
+        "name": "Rustic Brown Baggy Denim",
+        "intro": "Warm brown tone, relaxed fit.",
+        "price": 3199
+    },
+    {
+        "img": "beggyJeans/img28.png",
+        "name": "Vintage Blue Baggy Jeans",
+        "intro": "Retro blue wash, loose style.",
+        "price": 2799
+    },
+    {
+        "img": "beggyJeans/img29.png",
+        "name": "Slate Grey Wide Leg Jeans",
+        "intro": "Cool grey, oversized comfort.",
+        "price": 2899
+    }
+]

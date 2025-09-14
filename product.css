@@ -1,0 +1,669 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    position: relative;
+}
+
+:root {
+    --highlightingColor-: rgb(215, 214, 214);
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 15px;
+    padding-inline: 3em;
+    background-color: white;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+    position: sticky;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    z-index: 2000;
+}
+
+
+.logo img {
+    width: 180px;
+}
+
+.navLeft {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+ul {
+    display: flex;
+    gap: 10px;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 19px;
+    color: black;
+    padding: 12px;
+    border-radius: 5px;
+    letter-spacing: 1px;
+}
+
+ul li a:hover {
+    background-color: palevioletred;
+    color: white;
+    transition: all .4s ease-in-out;
+}
+
+ul li a.active {
+    background-color: palevioletred;
+    color: white;
+}
+
+.navRight {
+    display: flex;
+    gap: 15px;
+}
+
+.navRight i {
+    font-size: 20px;
+    color: palevioletred;
+    cursor: pointer;
+}
+
+
+
+.bars {
+    animation: spin .23s linear 1;
+    display: none;
+}
+
+.xmark {
+    animation: spin .23s linear 1;
+    display: none;
+}
+
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media screen and (max-width: 992px) {
+    nav {
+        padding-inline: 2em;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 40px;
+        background-color: black;
+        padding: 30px 20px;
+        height: 100vh;
+        width: 300px;
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        transform: translateX(-100%);
+        transition: all .4s ease-in;
+    }
+
+    ul li a {
+        color: white;
+        font-size: 22px;
+        font-weight: bolder;
+    }
+
+    .resp {
+        transform: translateX(0px);
+        transition: all .4s ease-in;
+    }
+
+    .bars {
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width: 860px) {
+    nav {
+        padding-inline: 1em;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    nav {
+        padding-inline: .5em;
+    }
+}
+
+/* navbar end */
+
+.container {
+    padding-block: 3em;
+    background-color: palevioletred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.container span {
+    font-size: 1.4em;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1.5px;
+}
+
+.container span a {
+    text-decoration: none;
+    padding-block: 3px;
+}
+
+.container span a:hover {
+    color: #000;
+    border-bottom: 5px solid #000;
+    transition: all .3s ease-in;
+}
+
+.home {
+    color: rgb(0, 0, 0);
+
+}
+
+.prod {
+    color: white;
+}
+
+/* container end  */
+
+.productBox {
+    padding-inline: 3em;
+    padding-block: 1.5em;
+    padding-bottom: 2em;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25% 1fr;
+    gap: 20px;
+}
+
+.productLinks {
+    height: 620px;
+    background-color: var(--highlightingColor-);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5em;
+    padding-inline-start: 15px;
+    padding-block: 15px;
+    padding-bottom: 10px;
+    position: sticky;
+    top: 10%;
+    left: 0%;
+
+}
+
+.productLinks .button {
+    width: 100%;
+    display: flex;
+    /* justify-content: center; */
+    gap: 10px;
+}
+
+.productLinks .button .btnn {
+    font-size: 18px;
+    padding: 5px 13px;
+    border-radius: 25px;
+    border: 2px solid palevioletred;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    cursor: pointer;
+}
+
+.AddToCard {
+    background-color: palevioletred;
+}
+
+.productLinks .button .btnn:hover {
+    background-color: palevioletred;
+    color: white;
+    transition: all .3s ease-in;
+}
+
+
+.links {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.links .name {
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 10px 8px;
+    width: 150px;
+}
+
+.links .name:hover {
+    color: red;
+}
+
+.AlProduct {
+    color: red;
+}
+
+.BeggyJeans {
+    color: black;
+}
+
+.Jacket {
+    color: black;
+}
+
+.Jeans {
+    color: black;
+}
+
+.PlaneShirt {
+    color: black;
+}
+
+.TShirt {
+    color: black;
+}
+
+.CheckShirt {
+    color: black;
+}
+
+.shoes {
+    color: black;
+}
+
+.Accessories {
+    color: black;
+}
+
+.Shawls {
+    color: black;
+}
+
+.Caps {
+    color: black;
+}
+
+
+
+.trending {
+    display: none;
+}
+
+#product {
+    background-color: palevioletred;
+    color: white;
+}
+
+
+/* 
+.productCards {
+    background-color: cyan;
+} */
+
+.productCard1 {
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.productDetails {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    /* background-color: cadetblue; */
+}
+
+.productDetails img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background-color: bisque;
+}
+
+.productDetails .sideMargin {
+    margin: 5px;
+}
+
+
+
+.productDetails button {
+    padding: 7px 10px;
+    border: 2px solid palevioletred;
+    border-radius: 5px;
+    background-color: palevioletred;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.peraisze {
+    font-size: 12px;
+}
+
+#beggyJeans {
+    display: none;
+}
+
+#Jackets {
+    display: none;
+}
+
+#Jeans {
+    display: none;
+}
+
+#planeShirt {
+    display: none;
+}
+
+#tShirt {
+    display: none;
+}
+
+#checkShirt {
+    display: none;
+}
+
+#Shoes {
+    display: none;
+}
+
+#accessories {
+    display: none;
+}
+
+#shawls {
+    display: none;
+}
+
+#caps {
+    display: none;
+}
+
+.box {
+    grid-template-columns: 1fr;
+}
+
+
+
+
+@media screen and (max-width: 1150px) {
+    .productCard1 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 1085px) {
+    .productBox {
+        grid-template-columns: none;
+        grid-template-rows: 1fr;
+        gap: 20px;
+    }
+
+    .productLinks {
+        position: static;
+        height: 300px;
+    }
+
+    .links {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .productBox {
+        padding-inline: 2em;
+    }
+}
+
+@media screen and (max-width: 945px) {
+    .productDetails img {
+        height: 160px;
+    }
+
+    .productDetails {
+        height: 350px;
+    }
+}
+
+@media screen and (max-width: 860px) {
+    .productBox {
+        padding-inline: 1em;
+    }
+}
+
+@media screen and (max-width: 657px) {
+    .productDetails {
+        height: 380px;
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .productBox {
+        padding-inline: .5em;
+    }
+
+    .productCard1 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 481px) {
+    .productLinks {
+        height: 385px;
+    }
+}
+
+
+/* footer start */
+
+footer {
+    width: 100%;
+    padding-inline: 3em;
+    padding-block: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    overflow-x: hidden;
+}
+
+.footerLogo {
+    width: 70%;
+}
+
+.footerLogo img {
+    width: 300px;
+}
+
+.footerLinks {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.pr p {
+    margin-block-end: 4px;
+}
+
+.pr a {
+    text-decoration: none;
+    font-size: 1.2em;
+    color: black;
+    transition: all .3s ease-in-out;
+}
+
+.pr a:hover {
+    color: palevioletred;
+}
+
+.footerProduct {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hh {
+    margin-right: 72px;
+}
+
+.hhh {
+    margin-right: 37px;
+}
+
+.productName h2 {
+    color: palevioletred;
+}
+
+.hello2 {
+    display: flex;
+    align-items: center;
+}
+
+.hello3 {
+    display: flex;
+    align-items: end;
+}
+
+@media screen and (max-width: 992px) {
+    footer {
+        padding-inline: 2em;
+    }
+}
+
+@media screen and (max-width: 860px) {
+    footer {
+        padding-inline: 1.5em;
+    }
+}
+
+@media screen and (max-width: 840px) {
+    .footerLogo {
+        justify-content: start;
+    }
+
+
+}
+
+@media screen and (max-width: 888px) {
+    .footerLogo {
+        width: 100%;
+    }
+
+    .footerLinks {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 670px) {
+    .footerLinks {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .hello2 {
+        align-items: start;
+    }
+
+    .hello3 {
+        align-items: start;
+    }
+
+    .footerLogo {
+        margin-left: -40px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .footerLinks {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footerLogo img {
+        width: 250px;
+    }
+}
+
+/* footer end */
+
+
+
+.AddToCardBox {
+    width: 30%;
+    padding-block: 5em;
+    text-align: center;
+    background: linear-gradient(to right, palevioletred, rgb(122, 122, 197));
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    display: none;
+}
+
+.AddToCardBox p {
+    font-size: 2em;
+}
+
+.AddToCardBox button {
+    padding: 5px 15px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    background-color: palevioletred;
+    border: 2px solid palevioletred;
+    color: white;
+    cursor: pointer;
+    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15),
+        3px 3px 6px rgba(0, 0, 0, 0.15),
+        -3px -3px 6px rgba(0, 0, 0, 0.15),
+        -3px -3px 6px rgba(0, 0, 0, 0.15);
+}
+
+@media screen and (max-width: 992px) {
+    .AddToCardBox {
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .AddToCardBox {
+        width: 90%;
+    }
+}
